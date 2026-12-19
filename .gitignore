@@ -1,0 +1,12 @@
+.DS_Store
+/Build/
+/Backup/
+DerivedData/
+*.app/
+*.zip
+*.sqlite*
+*.json
+*.log
+*.p12
+*.mobileprovision
+.env*
